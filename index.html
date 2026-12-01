@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NWB46C7R');</script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1C0CFB">
+
+<!-- SEO -->
+<title>conzzepta — Agencia Estratégica y Creativa de Marca</title>
+<meta name="description" content="conzzepta es una agencia estratégica y creativa. Construimos marcas desde la estrategia y las materializamos con creatividad, diseño y tecnología. Architecture before exposure.">
+<meta name="keywords" content="agencia de marketing estratégica, estrategia de marca, identidad de marca, posicionamiento, dirección creativa, branding, diseño web">
+<meta name="author" content="Pol Rego — conzzepta">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://conzzepta.es/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://conzzepta.es/">
+<meta property="og:title" content="conzzepta — Architecture before exposure">
+<meta property="og:description" content="Sin estrategia, todo es ruido. Primero el plano, después la estructura y solo entonces, al mundo.">
+<meta property="og:image" content="https://conzzepta.es/zzz.png">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="conzzepta">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://conzzepta.es/">
+<meta name="twitter:title" content="conzzepta — Architecture before exposure">
+<meta name="twitter:description" content="Sin estrategia, todo es ruido. Primero el plano, después la estructura y solo entonces, al mundo.">
+<meta name="twitter:image" content="https://conzzepta.es/zzz.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "conzzepta",
+  "description": "Agencia estratégica y creativa: estrategia de marca, identidad, experiencias digitales y herramientas digitales.",
+  "url": "https://conzzepta.es",
+  "logo": "https://conzzepta.es/zzz.png",
+  "founder": { "@type": "Person", "name": "Pol Rego" },
+  "email": "info@conzzepta.es",
+  "address": { "@type": "PostalAddress", "addressCountry": "ES" },
+  "sameAs": [
+    "https://www.linkedin.com/company/conzzepta/",
+    "https://www.instagram.com/conzzepta/"
+  ],
+  "serviceType": ["Estrategia de marca", "Identidad visual", "Posicionamiento de marca", "Dirección creativa", "Diseño web", "Herramientas digitales"]
+}
+</script>
+
+<link rel="icon" type="image/png" href="/zzz.png">
+<link rel="apple-touch-icon" href="/zzz.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --b:#1C0CFB;
+  --o:#FF7B00;
+  --w:#FFFFFF;
+  --ink:#0A0580;
+  --line:rgba(255,255,255,.2);
+  --pad:clamp(20px,4vw,64px);
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--b);color:var(--w);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--o);color:var(--w)}
+:focus-visible{outline:2px solid var(--o);outline-offset:3px}
+.tag{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+
+/* Lienzo de partículas: fijo detrás de todo */
+#lienzo{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block;pointer-events:none}
+main,footer,nav{position:relative;z-index:1}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:20;height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);transition:background .35s,border-color .35s,height .35s;border-bottom:1px solid transparent}
+nav.fondo{background:var(--b);border-bottom-color:var(--line);height:64px}
+.marca{font-weight:800;font-size:22px;letter-spacing:-.04em;text-decoration:none}
+.marca b{color:var(--o);font-weight:800}
+.nav-links{display:flex;gap:34px;list-style:none;align-items:center}
+.nav-links a{text-decoration:none;font-size:13px;font-weight:600;opacity:.75;transition:opacity .2s}
+.nav-links a:hover{opacity:1}
+.nav-cta{opacity:1!important;background:var(--w);color:var(--b);padding:10px 18px;font-weight:800!important}
+.progreso{position:fixed;left:0;top:0;height:2px;background:var(--o);width:0;z-index:21}
+
+/* ESCENAS */
+.escena{min-height:100svh;display:flex;align-items:center;padding:110px var(--pad) 80px}
+.texto{max-width:min(620px,48%)}
+@media (min-width:901px){.a-la-derecha{justify-content:flex-end}}
+.escena .tag{color:var(--o);display:block;margin-bottom:22px}
+h1,.h2{font-weight:800;letter-spacing:-.06em;line-height:.9}
+h1{font-size:clamp(54px,8.4vw,150px)}
+h1 em,.h2 em{font-style:normal;color:var(--o)}
+.h2{font-size:clamp(44px,6.4vw,112px)}
+.texto p{font-size:clamp(16px,1.45vw,20px);line-height:1.55;margin-top:26px;max-width:480px;opacity:.88}
+.texto p strong{font-weight:800;opacity:1}
+.acciones{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:17px 24px;font-weight:800;font-size:14px;letter-spacing:.04em;text-decoration:none;transition:transform .25s var(--ease)}
+.btn:hover{transform:translateY(-3px)}
+.btn .fl{transition:transform .25s var(--ease)}
+.btn:hover .fl{transform:translateX(5px)}
+.btn-o{background:var(--o);color:var(--w)}
+.btn-w{background:var(--w);color:var(--b)}
+.btn-linea{box-shadow:inset 0 0 0 1.5px currentColor}
+.portada{flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding-bottom:clamp(48px,8vh,96px)}
+.portada .texto{max-width:none;width:100%;display:flex;flex-direction:column;align-items:center}
+.portada .tag{margin-bottom:16px}
+.portada h1{white-space:nowrap;font-size:min(6.1vw,108px);letter-spacing:-.055em;line-height:1}
+.portada p{margin-top:18px;max-width:none}
+.portada .acciones{justify-content:center;margin-top:28px}
+.bajar{position:absolute;left:var(--pad);bottom:28px;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;opacity:.6;display:flex;align-items:center;gap:12px}
+.bajar i{width:34px;height:1px;background:currentColor;transform-origin:left;animation:linea 2s ease-in-out infinite}
+@keyframes linea{0%{transform:scaleX(0)}60%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
+
+/* Listas de las escenas */
+.pilares{list-style:none;margin-top:34px;border-top:1px solid var(--line);max-width:480px}
+.pilares li{display:grid;grid-template-columns:42px 1fr;padding:14px 0;border-bottom:1px solid var(--line);font-size:clamp(18px,1.7vw,24px);font-weight:800;letter-spacing:-.02em}
+.pilares li span{font-size:12px;font-weight:700;color:var(--o);padding-top:6px;letter-spacing:.1em}
+.pilares li small{display:block;font-size:14px;font-weight:500;letter-spacing:0;opacity:.7;margin-top:2px}
+
+/* Áreas (expertise) */
+.areas{padding:140px 0 120px;min-height:100svh}
+.areas .cab{padding:0 var(--pad)}
+.cinta{overflow:hidden;margin:56px 0 64px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0}
+.cinta-in{display:flex;width:max-content;animation:cinta 38s linear infinite}
+.cinta span{font-weight:800;font-size:clamp(56px,9vw,150px);letter-spacing:-.05em;line-height:1;white-space:nowrap;padding-right:.5em;color:var(--b);-webkit-text-stroke:3px var(--w);paint-order:stroke fill}
+.cinta span b{color:var(--o);-webkit-text-stroke:0;font-weight:800}
+@keyframes cinta{to{transform:translateX(-50%)}}
+.areas-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,48px);padding:0 var(--pad)}
+.area h3{font-size:clamp(20px,1.8vw,26px);font-weight:800;letter-spacing:-.03em;padding-top:16px;border-top:2px solid var(--w)}
+.area h3 span{display:block;font-size:12px;color:var(--o);letter-spacing:.14em;margin-bottom:8px}
+.area p{font-size:14px;line-height:1.5;opacity:.8;margin:12px 0 14px}
+.area ul{list-style:none}
+.area li{font-size:14px;font-weight:600;padding:7px 0;border-bottom:1px solid var(--line)}
+
+/* Inversión: mazo de cartas */
+.inversion{padding:140px var(--pad) 120px;overflow:hidden;min-height:100svh;display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(32px,5vw,90px);align-items:center}
+.inversion>*{min-width:0}
+.inv-txt p{font-size:clamp(16px,1.4vw,19px);line-height:1.55;margin-top:22px;max-width:420px;opacity:.88}
+.pestanas{list-style:none;margin-top:36px;border-top:1px solid var(--line);max-width:420px}
+.pestanas button{width:100%;display:grid;grid-template-columns:42px 1fr auto;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);text-align:left;font-size:clamp(18px,1.6vw,22px);font-weight:800;letter-spacing:-.02em;opacity:.55;transition:opacity .3s,padding .4s var(--ease)}
+.pestanas button span{font-size:12px;color:var(--o);letter-spacing:.1em}
+.pestanas button em{font-style:normal;font-size:14px;font-weight:600;letter-spacing:0;opacity:.8}
+.pestanas button[aria-pressed="true"]{opacity:1;padding-left:10px}
+.pestanas button:hover{opacity:1}
+.mazo-ctrl{display:flex;gap:10px;align-items:center;margin-top:28px}
+.mazo-ctrl .btn{padding:14px 20px}
+.mazo-cuenta{font-size:12px;font-weight:700;letter-spacing:.16em;opacity:.7;margin-left:8px}
+.mazo{position:relative;width:100%;max-width:620px;aspect-ratio:1.58/1;margin:110px auto 0;touch-action:pan-y;cursor:grab}
+.mazo:active{cursor:grabbing}
+.carta{position:absolute;inset:0;border-radius:8px;padding:clamp(18px,2.4vw,30px);display:flex;flex-direction:column;transform-origin:50% 0;
+  transition:transform .75s var(--ease),opacity .5s ease;will-change:transform;overflow:hidden;box-shadow:0 -1px 0 rgba(255,255,255,.25) inset}
+.carta-cab{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.carta-cab .mini{font-size:15px;letter-spacing:-.03em;text-transform:none}
+.carta h3{font-size:clamp(34px,4.4vw,62px);font-weight:800;letter-spacing:-.06em;line-height:.9;margin-top:auto}
+.carta .lema{font-size:clamp(13px,1.1vw,15px);line-height:1.4;margin-top:8px;max-width:34ch;opacity:.85}
+.carta ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;margin-top:14px;font-size:clamp(11px,.95vw,13px);font-weight:600}
+.carta li{display:flex;gap:7px;align-items:baseline}
+.carta li::before{content:"";width:5px;height:5px;flex-shrink:0;background:currentColor;opacity:.6;transform:translateY(-2px)}
+.carta-pie{display:flex;justify-content:space-between;align-items:flex-end;margin-top:16px;padding-top:14px;border-top:1px solid currentColor;border-top-color:rgba(127,127,127,.35)}
+.carta .precio{font-size:clamp(30px,3.2vw,46px);font-weight:800;letter-spacing:-.06em;line-height:1}
+.carta .precio small{font-size:13px;font-weight:600;letter-spacing:0;opacity:.7}
+.carta .desde{display:block;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.6;margin-bottom:4px}
+.carta .btn{padding:12px 16px;font-size:13px}
+.c-start{background:var(--w);color:var(--ink)}
+.c-start .btn{background:var(--b);color:var(--w)}
+.c-pos{background:var(--o);color:var(--w)}
+.c-pos .btn{background:var(--w);color:var(--o)}
+.c-pos .carta-cab b{background:var(--w);color:var(--o);padding:5px 8px;border-radius:3px}
+.c-brand{background:#0A0580;color:var(--w);box-shadow:0 0 0 1px rgba(255,255,255,.22) inset}
+.c-brand .btn{background:var(--o);color:var(--w)}
+.c-brand h3 em{font-style:normal;color:var(--o)}
+
+/* Contacto */
+.contacto{padding:140px var(--pad) 80px}
+.email{display:block;font-weight:300;font-size:clamp(40px,8.6vw,150px);letter-spacing:-.05em;line-height:1;text-decoration:none;margin:28px 0 64px;word-break:break-word;transition:color .3s}
+.email:hover{color:var(--o)}
+.contacto-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(32px,6vw,100px)}
+.contacto-grid>*{min-width:0}
+.contacto-izq p{font-size:clamp(16px,1.4vw,19px);line-height:1.55;max-width:360px;opacity:.88}
+.canales{list-style:none;margin-top:32px;border-top:1px solid var(--line)}
+.canales a{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700}
+.canales a span{color:var(--o)}
+form{display:grid;gap:4px}
+.campo{display:grid;gap:6px;padding:16px 0 10px;border-bottom:1.5px solid rgba(255,255,255,.55);transition:border-color .2s}
+.campo:focus-within{border-bottom-color:var(--o)}
+.campo label{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+.campo input,.campo select,.campo textarea{border:0;outline:0;background:transparent;font:inherit;font-size:clamp(17px,1.6vw,21px);font-weight:600;color:var(--w);padding:4px 0;-webkit-appearance:none;appearance:none;border-radius:0;width:100%}
+.campo select option{color:var(--ink)}
+.campo select{background-image:linear-gradient(45deg,transparent 50%,#fff 50%),linear-gradient(135deg,#fff 50%,transparent 50%);background-position:calc(100% - 14px) 55%,calc(100% - 8px) 55%;background-size:6px 6px;background-repeat:no-repeat;padding-right:28px}
+.campo textarea{resize:vertical;min-height:100px;line-height:1.45;font-size:17px}
+.campo input::placeholder,.campo textarea::placeholder{color:rgba(255,255,255,.4)}
+.fila{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.enviar{margin-top:26px;justify-content:space-between;width:100%;font-size:16px;padding:22px 26px}
+.enviar:disabled{opacity:.6;cursor:wait}
+.ok{display:none;padding:32px 0}
+.ok h3{font-size:clamp(36px,4vw,56px);font-weight:800;letter-spacing:-.05em}
+.ok p{font-size:17px;line-height:1.55;margin-top:12px}
+.legal-form{font-size:12px;opacity:.65;margin-top:14px}
+
+footer{padding:28px var(--pad);display:flex;justify-content:space-between;gap:20px;font-size:12px;letter-spacing:.06em;opacity:.7;border-top:1px solid var(--line)}
+
+/* Aparición de textos */
+.aparece{opacity:0;transform:translateY(30px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.aparece.visto{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .nav-links li:not(:last-child){display:none}
+  .texto{max-width:100%}
+  .escena{align-items:flex-end;padding-bottom:90px}
+  .portada{align-items:center}
+  .portada h1{font-size:6.9vw;letter-spacing:-.06em}
+  .portada p{font-size:15px}
+  .areas-grid{grid-template-columns:1fr 1fr;row-gap:40px}
+  .inversion{grid-template-columns:1fr}
+  .mazo{aspect-ratio:auto;height:460px;margin-top:90px}
+  .carta ul{grid-template-columns:1fr}
+  .carta li:nth-child(n+5){display:none}
+  .carta-pie{flex-direction:column;align-items:stretch;gap:12px}
+  .carta-pie .btn{justify-content:center}
+  .carta .precio{white-space:nowrap}
+  .contacto-grid{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .areas-grid{grid-template-columns:1fr}
+  .fila{grid-template-columns:1fr;gap:0}
+  footer{flex-direction:column}
+  .texto p,.pilares{text-shadow:0 1px 12px rgba(28,12,251,.9)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .aparece{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NWB46C7R" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<canvas id="lienzo" aria-hidden="true"></canvas>
+<div class="progreso" id="progreso"></div>
+
+<nav aria-label="Principal" id="nav">
+  <a href="#inicio" class="marca">con<b>zz</b>epta</a>
+  <ul class="nav-links">
+    <li><a href="#plano">Estrategia</a></li>
+    <li><a href="#estructura">Método</a></li>
+    <li><a href="#areas">Áreas</a></li>
+    <li><a href="#inversion">Inversión</a></li>
+    <li><a href="#contacto" class="nav-cta">Hablemos</a></li>
+  </ul>
+</nav>
+
+<main>
+  <!-- 00 · zz -->
+  <section class="escena portada" id="inicio" data-forma="zz" data-lado="centro" data-ancho=".6" data-ancho-movil=".84" data-y=".26" data-y-movil=".2">
+    <div class="texto">
+      <span class="tag">Architecture before exposure</span>
+      <h1>Agencia estratégica y <em>creativa.</em></h1>
+      <p>Primero construimos la estrategia de tu marca. <strong>Después, todo lo demás.</strong></p>
+      <div class="acciones">
+        <a href="#contacto" class="btn btn-w">Hablemos <span class="fl">→</span></a>
+        <a href="#estructura" class="btn btn-linea">Ver el método</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 · ruido -->
+  <section class="escena a-la-derecha" id="ruido" data-forma="ruido" data-lado="izq">
+    <div class="texto aparece">
+      <span class="tag">01 / El problema</span>
+      <h2 class="h2">Sin estrategia, todo es <em>ruido.</em></h2>
+      <p>Publicas, pero no conectas. Compites, pero no destacas. Inviertes, pero sin retorno. La mayoría de marcas comunica antes de saber quién es.</p>
+    </div>
+  </section>
+
+  <!-- 02 · plano -->
+  <section class="escena" id="plano" data-forma="plano" data-lado="der" data-y-movil=".2">
+    <div class="texto aparece">
+      <span class="tag">02 / Estrategia</span>
+      <h2 class="h2">Primero, <em>el plano.</em></h2>
+      <p>Antes de diseñar nada, definimos lo que no se ve y lo sostiene todo.</p>
+      <ul class="pilares">
+        <li><span>01</span><div>Propósito<small>Por qué existe tu marca.</small></div></li>
+        <li><span>02</span><div>Posicionamiento<small>Qué lugar ocupas en la cabeza de tu cliente.</small></div></li>
+        <li><span>03</span><div>Propuesta de valor<small>Por qué te eligen a ti y no a otro.</small></div></li>
+        <li><span>04</span><div>Personalidad y narrativa<small>Cómo hablas y qué cuentas.</small></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 03 · estructura -->
+  <section class="escena a-la-derecha" id="estructura" data-forma="edificio" data-lado="izq">
+    <div class="texto aparece">
+      <span class="tag">03 / Método Zoom to Zenith</span>
+      <h2 class="h2">Después, <em>la estructura.</em></h2>
+      <ul class="pilares">
+        <li><span>01</span><div>Entender<small>Tu empresa, tu mercado, tu competencia.</small></div></li>
+        <li><span>02</span><div>Definir<small>Dirección, posicionamiento y valor diferencial.</small></div></li>
+        <li><span>03</span><div>Construir<small>Identidad visual, verbal y conceptual.</small></div></li>
+        <li><span>04</span><div>Ordenar<small>Un sistema que mantiene la coherencia.</small></div></li>
+        <li><span>05</span><div>Exponer<small>Presencia con narrativa y dirección.</small></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 04 · mundo / áreas -->
+  <section class="areas" id="areas" data-forma="mundo" data-lado="centro" data-op=".5">
+    <div class="cab aparece">
+      <span class="tag" style="color:var(--o)">04 / Áreas</span>
+      <h2 class="h2" style="margin-top:22px">Y solo entonces, <em>al mundo.</em></h2>
+    </div>
+    <div class="cinta" aria-hidden="true"><div class="cinta-in">
+      <span>Brand Strategy <b>—</b> Creative &amp; Design <b>—</b> Digital Experiences <b>—</b> Digital Tools <b>—</b> </span>
+      <span>Brand Strategy <b>—</b> Creative &amp; Design <b>—</b> Digital Experiences <b>—</b> Digital Tools <b>—</b> </span>
+    </div></div>
+    <div class="areas-grid">
+      <div class="area aparece"><h3><span>01</span>Brand Strategy</h3><p>Quién eres, qué lugar ocupas y por qué te eligen.</p><ul><li>Diagnóstico de marca</li><li>Análisis competitivo</li><li>Posicionamiento</li><li>Propuesta de valor</li><li>Naming</li></ul></div>
+      <div class="area aparece"><h3><span>02</span>Creative &amp; Design</h3><p>La estrategia hecha lenguaje visual y verbal.</p><ul><li>Identidad visual</li><li>Dirección creativa</li><li>Sistemas gráficos</li><li>Diseño editorial</li><li>Campañas</li></ul></div>
+      <div class="area aparece"><h3><span>03</span>Digital Experiences</h3><p>Webs que no son escaparates: hacen que tu cliente actúe.</p><ul><li>Diseño y desarrollo web</li><li>Landing pages</li><li>UX/UI</li><li>Experiencias interactivas</li></ul></div>
+      <div class="area aparece"><h3><span>04</span>Digital Tools</h3><p>Herramientas que resuelven un problema concreto de tu negocio.</p><ul><li>Simuladores y calculadoras</li><li>Configuradores</li><li>Diagnósticos</li><li>Automatizaciones e IA</li></ul></div>
+    </div>
+  </section>
+
+  <!-- 05 · inversión: mazo de cartas -->
+  <section class="inversion" id="inversion" data-forma="mundo" data-lado="centro" data-tenue>
+    <div class="inv-txt aparece">
+      <span class="tag" style="color:var(--o)">05 / Inversión</span>
+      <h2 class="h2" style="margin-top:22px">Tres niveles. <em>Un mismo orden.</em></h2>
+      <p>Elige desde dónde empezar. Todos parten de la estrategia.</p>
+      <ul class="pestanas" id="pestanas">
+        <li><button data-ir="0" aria-pressed="false"><span>01</span>Start<em>desde 500€/mes</em></button></li>
+        <li><button data-ir="1" aria-pressed="false"><span>02</span>Positioning<em>desde 950€/mes</em></button></li>
+        <li><button data-ir="2" aria-pressed="false"><span>03</span>Brand System<em>a medida</em></button></li>
+      </ul>
+      <div class="mazo-ctrl">
+        <button class="btn btn-linea" id="mazoSig">Siguiente carta <span class="fl">↓</span></button>
+        <span class="mazo-cuenta" id="mazoCuenta">01 / 03</span>
+      </div>
+    </div>
+
+    <div class="mazo" id="mazo" aria-roledescription="mazo de cartas" aria-label="Planes de conzzepta">
+      <article class="carta c-start" data-i="1">
+        <div class="carta-cab"><span>Nivel 01</span><span class="mini">con<b style="color:var(--o)">zz</b>epta</span></div>
+        <h3>Start</h3>
+        <p class="lema">Para negocios que necesitan construir una presencia profesional desde cero.</p>
+        <ul><li>Estrategia inicial de marca</li><li>Dirección visual básica</li><li>Contenido estratégico</li><li>Optimización de presencia</li><li>Revisión mensual de coherencia</li></ul>
+        <div class="carta-pie"><div><span class="desde">Desde</span><span class="precio">500€<small> / mes</small></span></div>
+          <a href="#contacto" class="btn" data-plan="Start — Nivel 01">Solicitar información →</a></div>
+      </article>
+
+      <article class="carta c-pos" data-i="2">
+        <div class="carta-cab"><span>Nivel 02</span><b>Servicio principal</b></div>
+        <h3>Positioning</h3>
+        <p class="lema">Para marcas que necesitan dejar de comunicar sin dirección.</p>
+        <ul><li>Estrategia de marca completa</li><li>Posicionamiento y territorio</li><li>Dirección creativa</li><li>Sistema visual e identidad</li><li>Contenido estratégico</li><li>Redes con estructura</li><li>Optimización digital continua</li></ul>
+        <div class="carta-pie"><div><span class="desde">Desde</span><span class="precio">950€<small> / mes</small></span></div>
+          <a href="#contacto" class="btn" data-plan="Positioning — Nivel 02">Iniciar proyecto →</a></div>
+      </article>
+
+      <article class="carta c-brand" data-i="3">
+        <div class="carta-cab"><span>Nivel 03</span><span class="mini">con<b style="color:var(--o)">zz</b>epta</span></div>
+        <h3>Brand <em>System</em></h3>
+        <p class="lema">Construcción completa, para marcas que quieren hacerlo bien desde dentro.</p>
+        <ul><li>Rebranding o marca desde cero</li><li>Estrategia de marca profunda</li><li>Identidad visual completa</li><li>Arquitectura de marca</li><li>Desarrollo web estratégico</li><li>Dirección integral de marca</li></ul>
+        <div class="carta-pie"><div><span class="desde">Precio</span><span class="precio">A medida</span></div>
+          <a href="#contacto" class="btn" data-plan="Brand System — Nivel 03">Hablemos →</a></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 06 · contacto -->
+  <section class="contacto" id="contacto" data-forma="zz" data-lado="centro" data-tenue>
+    <span class="tag" style="color:var(--o)">06 / Contacto</span>
+    <a class="email" href="mailto:info@conzzepta.es">info@conzzepta.es</a>
+    <div class="contacto-grid">
+      <div class="contacto-izq">
+        <p>Cuéntanos en qué punto está tu marca. Te respondemos en menos de 48 horas, con honestidad estratégica y sin compromiso.</p>
+        <ul class="canales">
+          <li><a href="https://www.linkedin.com/company/conzzepta/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a></li>
+          <li><a href="https://www.instagram.com/conzzepta/" target="_blank" rel="noopener">Instagram <span>↗</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <form id="contactForm" action="https://formspree.io/f/xgopjlen" method="POST">
+          <div class="fila">
+            <div class="campo"><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required autocomplete="name"></div>
+            <div class="campo"><label for="empresa">Empresa / marca</label><input type="text" id="empresa" name="empresa" placeholder="Tu marca" autocomplete="organization"></div>
+          </div>
+          <div class="campo"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="tu@email.com" required autocomplete="email"></div>
+          <div class="campo"><label for="tipo">¿Qué necesitas?</label>
+            <select id="tipo" name="tipo" required>
+              <option value="" disabled selected>Elige una opción</option>
+              <option value="Start — Nivel 01">Start · desde 500€/mes</option>
+              <option value="Positioning — Nivel 02">Positioning · desde 950€/mes</option>
+              <option value="Brand System — Nivel 03">Brand System · a medida</option>
+              <option value="Web o herramienta digital">Una web o herramienta digital</option>
+              <option value="No lo sé aún">No lo sé aún, quiero hablar</option>
+            </select>
+          </div>
+          <div class="campo"><label for="mensaje">Cuéntanos más</label><textarea id="mensaje" name="mensaje" placeholder="En qué punto estás y qué quieres conseguir…" required></textarea></div>
+          <button type="submit" class="btn btn-o enviar">Enviar solicitud <span class="fl">→</span></button>
+          <p class="legal-form">Usaremos tus datos solo para responderte.</p>
+        </form>
+        <div class="ok" id="formOk" role="status">
+          <h3>Recibido<span style="color:var(--o)">.</span></h3>
+          <p>Gracias por escribir a conzzepta. Te respondemos en menos de 48 horas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© <span id="anio">2026</span> conzzepta · Fundado por Pol Rego</span>
+  <span>Architecture before exposure.</span>
+</footer>
+
+<!-- Interfaz: aparición, formulario, barra de progreso (funciona aunque falle el 3D) -->
+<script>
+(function(){
+  document.getElementById('anio').textContent = new Date().getFullYear();
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('visto'); io.unobserve(e.target); } }); }, {threshold:.2});
+  document.querySelectorAll('.aparece').forEach(function(el){ io.observe(el); });
+
+  var barra = document.getElementById('progreso');
+  var nav = document.getElementById('nav');
+  window.addEventListener('scroll', function(){
+    nav.classList.toggle('fondo', scrollY > 24);
+    var max = document.documentElement.scrollHeight - innerHeight;
+    barra.style.width = (max > 0 ? scrollY / max * 100 : 0) + '%';
+  }, {passive:true});
+
+  /* Mazo de cartas: la de delante cae, las demás avanzan y la que cae vuelve al fondo */
+  (function(){
+    var mazo = document.getElementById('mazo'); if (!mazo) return;
+    var cartas = [].slice.call(mazo.querySelectorAll('.carta')), n = cartas.length;
+    var orden = cartas.map(function(_, i){ return i; }), ocupado = false;
+    var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var pest = [].slice.call(document.querySelectorAll('#pestanas button')), cuenta = document.getElementById('mazoCuenta');
+    function paso(){ return innerWidth < 900 ? 22 : 32; }
+    function sitio(c, p){
+      c.style.zIndex = 20 - p;
+      c.style.transform = 'translate3d(0,' + (-p * paso()) + 'px,0) scale(' + (1 - p * .07) + ')';
+      c.style.opacity = p > 3 ? 0 : 1;
+      var delante = p === 0;
+      c.setAttribute('aria-hidden', delante ? 'false' : 'true');
+      c.querySelectorAll('a,button').forEach(function(el){ el.tabIndex = delante ? 0 : -1; });
+    }
+    function colocar(){
+      orden.forEach(function(ci, p){ sitio(cartas[ci], p); });
+      var f = orden[0];
+      pest.forEach(function(b){ b.setAttribute('aria-pressed', +b.dataset.ir === f ? 'true' : 'false'); });
+      cuenta.textContent = '0' + (f + 1) + ' / 03';
+    }
+    function siguiente(cb){
+      if (ocupado) return; ocupado = true;
+      var f = cartas[orden[0]];
+      orden.push(orden.shift());
+      // La de delante cae
+      f.style.zIndex = 30;
+      f.style.transform = 'translate3d(0,120%,0) rotate(-5deg)';
+      f.style.opacity = 0;
+      // Las demás avanzan un puesto
+      orden.slice(0, n - 1).forEach(function(ci, p){ sitio(cartas[ci], p); });
+      setTimeout(function(){
+        // Vuelve al fondo sin que se vea el salto
+        f.style.transition = 'none';
+        f.style.transform = 'translate3d(0,' + (-(n - 1) * paso() - 40) + 'px,0) scale(' + (1 - (n - 1) * .07) + ')';
+        f.style.zIndex = 20 - (n - 1);
+        void f.offsetWidth;
+        f.style.transition = '';
+        colocar();
+        setTimeout(function(){ ocupado = false; if (cb) cb(); }, reduce ? 0 : 380);
+      }, reduce ? 0 : 520);
+    }
+    function irA(i){ if (orden[0] === i || ocupado) return; siguiente(function(){ irA(i); }); }
+    document.getElementById('mazoSig').addEventListener('click', function(){ parar(); siguiente(); });
+    pest.forEach(function(b){ b.addEventListener('click', function(){ parar(); irA(+b.dataset.ir); }); });
+    // Pulsar la carta (fuera de su botón) o deslizar con el dedo pasa a la siguiente
+    var x0 = null, y0 = null;
+    mazo.addEventListener('pointerdown', function(e){ x0 = e.clientX; y0 = e.clientY; });
+    mazo.addEventListener('pointerup', function(e){
+      if (x0 === null) return;
+      var dx = e.clientX - x0, dy = e.clientY - y0; x0 = null;
+      if (e.target.closest('a,button')) return;
+      parar();
+      if (Math.abs(dx) > 30 || Math.abs(dy) > 30 || (Math.abs(dx) < 6 && Math.abs(dy) < 6)) siguiente();
+    });
+    // Pasa solo mientras se ve, hasta que la persona toque algo
+    var auto = null, visible = false, tocado = false;
+    function parar(){ tocado = true; clearInterval(auto); auto = null; }
+    function arrancar(){ if (auto || tocado || reduce || !visible) return; auto = setInterval(function(){ if (!document.hidden) siguiente(); }, 2800); }
+    new IntersectionObserver(function(es){ visible = es[0].isIntersecting; if (visible) arrancar(); else { clearInterval(auto); auto = null; } }, {threshold:.45}).observe(mazo);
+    mazo.addEventListener('mouseenter', function(){ clearInterval(auto); auto = null; });
+    mazo.addEventListener('mouseleave', arrancar);
+    addEventListener('resize', colocar);
+    colocar();
+  })();
+
+  document.querySelectorAll('[data-plan]').forEach(function(a){ a.addEventListener('click', function(){ document.getElementById('tipo').value = a.dataset.plan; }); });
+
+  var form = document.getElementById('contactForm'), ok = document.getElementById('formOk');
+  form.addEventListener('submit', async function(e){
+    e.preventDefault();
+    var btn = form.querySelector('button[type="submit"]'), txt = btn.innerHTML;
+    btn.disabled = true; btn.innerHTML = 'Enviando…';
+    try {
+      var res = await fetch(form.action, { method:'POST', body:new FormData(form), headers:{'Accept':'application/json'} });
+      if (res.ok){ form.style.display='none'; ok.style.display='block'; }
+      else {
+        var j = await res.json().catch(function(){ return {}; });
+        var msg = (j.errors && j.errors.map(function(x){return x.message;}).join(', ')) || 'error desconocido';
+        alert('No se pudo enviar (' + msg + '). Escríbenos a info@conzzepta.es');
+        btn.disabled = false; btn.innerHTML = txt;
+      }
+    } catch(err){
+      alert('No se pudo conectar. Escríbenos directamente a info@conzzepta.es');
+      btn.disabled = false; btn.innerHTML = txt;
+    }
+  });
+})();
+</script>
+
+<!-- Escena 3D: una nube de partículas que cambia de forma al bajar -->
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
+
+const lienzo = document.getElementById('lienzo');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const movil = innerWidth < 900;
+const N = movil ? 5200 : 11000;
+const rnd = (a, b) => a + Math.random() * (b - a);
+
+/* ── Formas: cada una devuelve N posiciones (x,y,z) ── */
+function formaZZ(){
+  const W = 690, H = 194, c = document.createElement('canvas'); c.width = W; c.height = H;
+  const g = c.getContext('2d');
+  g.fill(new Path2D('M18 0H338L145 154H335V194H0L192 39H18Z'));
+  g.fill(new Path2D('M351 0H689L485 154H685V194H335L533 39H351Z'));
+  const d = g.getImageData(0, 0, W, H).data, pts = [];
+  for (let y = 0; y < H; y += 2) for (let x = 0; x < W; x += 2) if (d[(y*W + x)*4 + 3] > 128) pts.push(x, y);
+  const out = new Float32Array(N*3), k = 4.8 / W;
+  for (let i = 0; i < N; i++){
+    const j = (Math.random() * pts.length / 2 | 0) * 2;
+    out[i*3]   = (pts[j]   + rnd(-1,1) - W/2) * k;
+    out[i*3+1] = -(pts[j+1] + rnd(-1,1) - H/2) * k;
+    out[i*3+2] = rnd(-.28, .28);
+  }
+  return out;
+}
+function formaRuido(){
+  const out = new Float32Array(N*3);
+  for (let i = 0; i < N; i++){ out[i*3] = rnd(-9, 9); out[i*3+1] = rnd(-5.5, 5.5); out[i*3+2] = rnd(-6, 4); }
+  return out;
+}
+function formaPlano(){
+  // Retícula sobre el suelo + ejes de replanteo: el plano antes de construir
+  const out = new Float32Array(N*3), L = 2.6, lineas = 13;
+  for (let i = 0; i < N; i++){
+    const r = Math.random();
+    let x, y = -1.1, z;
+    if (r < .82){
+      const k = (Math.random() * lineas | 0) / (lineas - 1) * 2 - 1, t = rnd(-1, 1);
+      if (Math.random() < .5){ x = k * L; z = t * L; } else { x = t * L; z = k * L; }
+    } else {
+      // Marcas verticales en las esquinas de la futura planta
+      const esq = [[-1.8,-.8],[-.6,-.8],[.6,-.8],[1.8,-.8],[-1.8,.8],[-.6,.8],[.6,.8],[1.8,.8]][Math.random()*8|0];
+      x = esq[0] + rnd(-.04,.04); z = esq[1] + rnd(-.04,.04); y = -1.1 + Math.random() * .5;
+    }
+    out[i*3] = x; out[i*3+1] = y; out[i*3+2] = z;
+  }
+  return out;
+}
+function enCaja(cx, cy, cz, sx, sy, sz){
+  // Punto en la superficie de una caja
+  const cara = Math.random() * 6 | 0, u = rnd(-.5,.5), v = rnd(-.5,.5);
+  let x = u*sx, y = v*sy, z = (Math.random()<.5?-.5:.5)*sz;
+  if (cara < 2){ x = u*sx; y = (cara?.5:-.5)*sy; z = v*sz; }
+  else if (cara < 4){ x = (cara===2?.5:-.5)*sx; y = u*sy; z = v*sz; }
+  return [cx+x, cy+y, cz+z];
+}
+// Qué partículas se pintan de naranja en cada forma (1 = naranja). Si no hay, se usa el reparto general.
+const NARANJA = {};
+
+function enAristaCaja(sx, sy, sz){
+  // Punto sobre una de las 12 aristas de una caja centrada en el origen
+  const e = Math.random() * 12 | 0, t = rnd(-.5, .5), sg = () => Math.random() < .5 ? -.5 : .5;
+  if (e < 4) return [t*sx, sg()*sy, sg()*sz];
+  if (e < 8) return [sg()*sx, t*sy, sg()*sz];
+  return [sg()*sx, sg()*sy, t*sz];
+}
+function formaTorre(){
+  // Torre contemporánea: 5 volúmenes apilados, cada uno girado y desplazado. Uno por paso del método; la cima, naranja.
+  const out = new Float32Array(N*3), nar = new Float32Array(N);
+  const B = [ // [ancho, alto, fondo, desplazamiento x, desplazamiento z, giro]
+    [2.2, .46, 1.4,  0,   0,   0],
+    [2.05,.46, 1.3,  .26, .08, .2],
+    [1.95,.46, 1.3, -.18, -.08,.42],
+    [1.85,.46, 1.2,  .28, .1,  .66],
+    [1.7, .46, 1.1,  .04, 0,   .9]
+  ];
+  const HUECO = .09, y0 = -1.38;
+  for (let i = 0; i < N; i++){
+    const b = Math.random() * B.length | 0, [w, h, d, ox, oz, g] = B[b];
+    let p = Math.random() < .58 ? enAristaCaja(w, h, d) : enCaja(0, 0, 0, w, h, d);
+    // Líneas de forjado en las fachadas para que se lean las plantas
+    if (Math.random() < .12){ const lado = Math.random() < .5 ? -.5 : .5; p = [rnd(-.5,.5)*w, 0, lado*d]; }
+    const c = Math.cos(g), sn = Math.sin(g), x = p[0]*c - p[2]*sn, z = p[0]*sn + p[2]*c;
+    out[i*3] = x + ox; out[i*3+1] = p[1] + y0 + b*(h + HUECO) + h/2; out[i*3+2] = z + oz;
+    nar[i] = b === B.length - 1 ? 1 : 0;
+  }
+  NARANJA.torre = nar;
+  return out;
+}
+function formaRed(){
+  // La estrategia en el centro (naranja), cuatro áreas conectadas a ella y el mercado alrededor
+  const out = new Float32Array(N*3), nar = new Float32Array(N);
+  const centro = [0, 0, 0], ejes = [];
+  for (let k = 0; k < 4; k++){
+    const a = k / 4 * Math.PI * 2 + .4;
+    ejes.push([Math.cos(a) * 1.75, (k % 2 ? .55 : -.45), Math.sin(a) * 1.75]);
+  }
+  const satelites = [];
+  for (let k = 0; k < 44; k++){
+    const eje = ejes[k % 4], a = rnd(0, Math.PI*2), e = rnd(-1, 1), r = rnd(.9, 1.6);
+    satelites.push({ eje, p: [eje[0]*1.45 + Math.cos(a)*Math.sqrt(1-e*e)*r, eje[1]*1.3 + e*r*.8, eje[2]*1.45 + Math.sin(a)*Math.sqrt(1-e*e)*r] });
+  }
+  const bola = (c, r) => { const u = rnd(-1,1), a = rnd(0, Math.PI*2), rr = r * Math.cbrt(Math.random()), q = Math.sqrt(1-u*u);
+    return [c[0] + Math.cos(a)*q*rr, c[1] + u*rr, c[2] + Math.sin(a)*q*rr]; };
+  const linea = (p1, p2) => { const t = Math.random(); return [p1[0]+(p2[0]-p1[0])*t + rnd(-.012,.012), p1[1]+(p2[1]-p1[1])*t + rnd(-.012,.012), p1[2]+(p2[2]-p1[2])*t + rnd(-.012,.012)]; };
+  for (let i = 0; i < N; i++){
+    const r = Math.random(); let p, n = 0;
+    if (r < .14){ p = bola(centro, .42); n = 1; }                                   // núcleo: la estrategia
+    else if (r < .36){ const e = ejes[Math.random()*4|0]; p = linea(centro, e); n = Math.random() < .35 ? 1 : 0; } // de la estrategia a cada área
+    else if (r < .56){ p = bola(ejes[Math.random()*4|0], .24); }                    // las 4 áreas
+    else if (r < .80){ const s = satelites[Math.random()*satelites.length|0]; p = linea(s.eje, s.p); } // conexiones al mercado
+    else { const s = satelites[Math.random()*satelites.length|0]; p = bola(s.p, .07); } // el mercado: clientes, canales
+    out[i*3] = p[0]; out[i*3+1] = p[1]; out[i*3+2] = p[2]; nar[i] = n;
+  }
+  NARANJA.red = nar;
+  return out;
+}
+
+const FORMAS = { zz: formaZZ(), ruido: formaRuido(), plano: formaPlano(), edificio: formaTorre(), mundo: formaRed() };
+NARANJA.edificio = NARANJA.torre; NARANJA.mundo = NARANJA.red;
+
+/* ── Escena ── */
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas: lienzo, antialias: false, alpha: true, powerPreference: 'high-performance' }); }
+catch (e) { lienzo.remove(); throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const escena = new THREE.Scene();
+const camara = new THREE.PerspectiveCamera(38, 1, .1, 100);
+camara.position.set(0, .7, 10); camara.lookAt(0, 0, 0);
+
+const punto = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  const gr = g.createRadialGradient(32,32,0,32,32,32); gr.addColorStop(0,'rgba(255,255,255,1)'); gr.addColorStop(.45,'rgba(255,255,255,.9)'); gr.addColorStop(1,'rgba(255,255,255,0)');
+  g.fillStyle = gr; g.fillRect(0,0,64,64); return new THREE.CanvasTexture(c); })();
+
+const geo = new THREE.BufferGeometry();
+const base = new Float32Array(N), pos = new Float32Array(N*3), col = new Float32Array(N*3), retraso = new Float32Array(N), fase = new Float32Array(N);
+const blanco = new THREE.Color('#ffffff'), naranja = new THREE.Color('#FF7B00');
+for (let i = 0; i < N; i++){
+  base[i] = Math.random() < .13 ? 1 : 0;
+  const c = base[i] ? naranja : blanco;
+  col[i*3] = c.r; col[i*3+1] = c.g; col[i*3+2] = c.b;
+  retraso[i] = Math.random() * .35; fase[i] = Math.random() * Math.PI * 2;
+}
+pos.set(FORMAS.zz);
+geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+const mat = new THREE.PointsMaterial({ size: movil ? .05 : .042, map: punto, vertexColors: true, transparent: true, depthWrite: false, opacity: 1, sizeAttenuation: true });
+const nube = new THREE.Points(geo, mat);
+const grupo = new THREE.Group(); grupo.add(nube); escena.add(grupo);
+
+/* ── Qué forma toca según el scroll ── */
+const escenas = [...document.querySelectorAll('[data-forma]')];
+let anclas = [], mitad = 5, alto = 3.4, escBase = 1;
+function medir(){
+  anclas = escenas.map(s => ({
+    y: s.offsetTop + Math.min(s.offsetHeight, innerHeight) / 2 - innerHeight / 2,
+    forma: s.dataset.forma,
+    x: movil ? 0 : (s.dataset.lado === 'der' ? mitad * .5 : s.dataset.lado === 'izq' ? -mitad * .5 : 0),
+    ancho: parseFloat(movil ? (s.dataset.anchoMovil || 0) : (s.dataset.ancho || 0)),
+    yy: parseFloat(movil ? (s.dataset.yMovil || 0) : (s.dataset.y || 0)),
+    op: s.dataset.op ? parseFloat(s.dataset.op) * (movil ? .7 : 1) : s.hasAttribute('data-tenue') ? (movil ? .22 : .28) : (movil ? .48 : 1)
+  }));
+}
+function tramo(){
+  const y = scrollY;
+  if (y <= anclas[0].y) return [0, 0, 0];
+  for (let i = 0; i < anclas.length - 1; i++){
+    if (y < anclas[i+1].y) return [i, i+1, (y - anclas[i].y) / (anclas[i+1].y - anclas[i].y)];
+  }
+  const u = anclas.length - 1; return [u, u, 0];
+}
+const suave = t => t*t*(3 - 2*t);
+
+function ajustar(){
+  const w = innerWidth, h = innerHeight;
+  renderer.setSize(w, h, false);
+  camara.aspect = w / h; camara.updateProjectionMatrix();
+  mitad = Math.tan(THREE.MathUtils.degToRad(camara.fov / 2)) * camara.position.z * camara.aspect;
+  alto = Math.tan(THREE.MathUtils.degToRad(camara.fov / 2)) * camara.position.z;
+  escBase = movil ? Math.min(.66, mitad * .85 / 2.6) : Math.min(1, mitad * .5 * .85 / 2.4);
+  medir();
+  // Escala y altura de cada escena (la portada lleva el zz grande y centrado)
+  anclas.forEach(a => {
+    a.esc = a.ancho ? a.ancho * mitad / 2.4 : escBase;
+    a.y3 = (a.yy ? a.yy : (movil ? .04 : 0)) * alto;
+  });
+}
+addEventListener('resize', ajustar);
+ajustar();
+
+let ratonX = 0, ratonY = 0;
+if (!movil) addEventListener('pointermove', e => { ratonX = e.clientX / innerWidth - .5; ratonY = e.clientY / innerHeight - .5; });
+
+let colorSucio = false, giro = 0, tPrev = performance.now(), xActual = anclas[0].x, opActual = anclas[0].op, escActual = anclas[0].esc, yActual = anclas[0].y3;
+function cuadro(ahora){
+  const dt = Math.min(.05, (ahora - tPrev) / 1000); tPrev = ahora;
+  const [a, b, tRaw] = tramo(), A = FORMAS[anclas[a].forma], B = FORMAS[anclas[b].forma];
+  const mismo = A === B, t = ahora / 1000;
+  const nA = NARANJA[anclas[a].forma], nB = NARANJA[anclas[b].forma], conColor = nA || nB;
+  for (let i = 0; i < N; i++){
+    const k = mismo ? 0 : suave(Math.min(1, Math.max(0, (tRaw - retraso[i]) / .65)));
+    const j = i*3, osc = reduce ? 0 : Math.sin(t*1.3 + fase[i]) * .018;
+    pos[j]   = A[j]   + (B[j]   - A[j])   * k + osc;
+    pos[j+1] = A[j+1] + (B[j+1] - A[j+1]) * k + osc;
+    pos[j+2] = A[j+2] + (B[j+2] - A[j+2]) * k;
+    if (conColor){
+      const wa = nA ? nA[i] : base[i], wb = nB ? nB[i] : base[i], w = wa + (wb - wa) * k;
+      col[j] = 1; col[j+1] = 1 + (naranja.g - 1) * w; col[j+2] = 1 + (naranja.b - 1) * w;
+    } else if (colorSucio){ const w = base[i]; col[j] = 1; col[j+1] = 1 + (naranja.g - 1) * w; col[j+2] = 1 + (naranja.b - 1) * w; }
+  }
+  geo.attributes.position.needsUpdate = true;
+  if (conColor || colorSucio){ geo.attributes.color.needsUpdate = true; colorSucio = !!conColor; }
+
+  // Posición lateral y brillo según la escena
+  const xObj = anclas[a].x + (anclas[b].x - anclas[a].x) * suave(tRaw);
+  const opObj = anclas[a].op + (anclas[b].op - anclas[a].op) * suave(tRaw);
+  const escObj = anclas[a].esc + (anclas[b].esc - anclas[a].esc) * suave(tRaw);
+  const yObj = anclas[a].y3 + (anclas[b].y3 - anclas[a].y3) * suave(tRaw);
+  xActual += (xObj - xActual) * .08; opActual += (opObj - opActual) * .08;
+  escActual += (escObj - escActual) * .08; yActual += (yObj - yActual) * .08;
+  grupo.position.set(xActual, yActual, 0); grupo.scale.setScalar(escActual); mat.opacity = opActual;
+
+  // Giro continuo (el zz da vueltas) + leve respuesta al ratón
+  if (!reduce) giro += dt * .32;
+  grupo.rotation.y += ((giro + ratonX * .5) - grupo.rotation.y) * .08;
+  grupo.rotation.x += ((ratonY * .18) - grupo.rotation.x) * .06;
+
+  renderer.render(escena, camara);
+  requestAnimationFrame(cuadro);
+}
+requestAnimationFrame(cuadro);
+</script>
+</body>
+</html>
